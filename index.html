@@ -8,14 +8,15 @@
   <meta name="theme-color" content="#07110c">
   <meta property="og:title" content="Gambi — Spectacle humoristique">
   <meta property="og:description" content="Une conférence sur les animaux préhistoriques… par un professeur qui finit par devenir l'un d'eux.">
-  <meta property="og:image" content="img/hero-jungle.jpg">
+  <meta property="og:image" content="img/gambi-logo-badge.png">
   <meta property="og:type" content="website">
-  <link rel="icon" href="img/gambi-avatar.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/gambi-logo-rond.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Spicy+Rice&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="img/hero-jungle.jpg">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -24,7 +25,7 @@
   <header class="nav" id="nav">
     <div class="nav__inner">
       <a href="#top" class="nav__brand" aria-label="Gambi, retour en haut">
-        <img src="img/gambi-avatar.jpg" alt="" width="34" height="34">
+        <img src="img/gambi-logo-rond.png" alt="" width="40" height="40">
         <span class="wordmark">gambi</span>
       </a>
       <nav class="nav__links" id="navLinks" aria-label="Menu principal">
@@ -53,7 +54,7 @@
         <p class="hero__lead reveal">Spectacle humoristique pour enfants et adultes, avec une partie visuelle importante et des animaux préhistoriques.</p>
         <div class="hero__actions reveal">
           <a href="#agenda" class="btn btn--primary">Voir les prochaines dates</a>
-          <a href="#spectacle" class="btn btn--ghost">Découvrir l'univers</a>
+          <a href="https://youtu.be/upk5YrCOoCU" class="btn btn--ghost" target="_blank" rel="noopener">Découvrir l'univers</a>
         </div>
       </div>
       <a href="#agenda" class="next-pill reveal" id="nextPill" hidden>
@@ -154,7 +155,7 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow eyebrow--dark reveal">Ils sont venus</p>
-          <h2 class="h2 reveal">Le public en parle.</h2>
+          <h2 class="h2 reveal">Les rires de Gambi.</h2>
         </div>
         <div class="reviews__grid">
           <figure class="review reveal">
@@ -184,15 +185,15 @@
         </div>
         <div class="invite__form-wrap">
           <p class="eyebrow eyebrow--accent reveal">Inviter Gambi</p>
-          <h2 class="h2 reveal">Un anniversaire, une fête, un spectacle ?</h2>
-          <p class="body-lg muted reveal">Racontez-nous votre événement. Gambi vous répond rapidement.</p>
+          <h2 class="h2 reveal">Invitez Gambi à vos événements !</h2>
+          <p class="body-lg muted reveal">Prêt à faire vibrer votre salle ? Que ce soit pour un anniversaire, une fête d'entreprise ou un spectacle original, Gambi est là pour créer des souvenirs inoubliables. N'hésitez pas à nous contacter pour en savoir plus sur ses prestations et ses tarifs.</p>
 
           <form class="form reveal" id="inviteForm" novalidate>
             <div class="form__row">
-              <label class="field"><span>Prénom*</span><input name="prenom" autocomplete="given-name" required></label>
-              <label class="field"><span>Nom*</span><input name="nom" autocomplete="family-name" required></label>
+              <label class="field"><span>Prénom*</span><input name="prenom" autocomplete="given-name" placeholder="Jean" required></label>
+              <label class="field"><span>Nom*</span><input name="nom" autocomplete="family-name" placeholder="Dupont" required></label>
             </div>
-            <label class="field"><span>Email de l'organisateur*</span><input type="email" name="email" autocomplete="email" required></label>
+            <label class="field"><span>Email de l'organisateur*</span><input type="email" name="email" autocomplete="email" placeholder="dinosaure@exemple.fr" required></label>
             <fieldset class="field field--choices">
               <legend>Type d'événement*</legend>
               <div class="choices">
@@ -202,7 +203,7 @@
                 <label><input type="radio" name="type" value="Autre"><span>Autre</span></label>
               </div>
             </fieldset>
-            <label class="field"><span>Message pour Gambi</span><textarea name="message" rows="4" placeholder="Date, lieu, nombre d'invités…"></textarea></label>
+            <label class="field"><span>Message pour Gambi</span><textarea name="message" rows="4" placeholder="Dites-lui s'il y aura des feuilles fraîches à manger…"></textarea></label>
             <button class="btn btn--primary btn--block" type="submit">Envoyer l'invitation</button>
             <p class="form__status" id="formStatus" role="status"></p>
           </form>
@@ -213,12 +214,17 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a href="#top" class="wordmark footer__brand">gambi</a>
+      <a href="#top" class="footer__brand" aria-label="Gambi, retour en haut"><img src="img/gambi-logo-badge.png" alt="Logo Gambi" width="120" height="120" loading="lazy"></a>
       <nav aria-label="Pied de page">
         <a href="#spectacle">Le spectacle</a>
         <a href="#agenda">Agenda</a>
         <a href="#avis">Avis</a>
         <a href="#inviter">Contact</a>
+      </nav>
+      <nav class="footer__social" aria-label="Réseaux sociaux">
+        <a href="https://www.facebook.com/gambijurassic" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/gambi_insta4/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtu.be/upk5YrCOoCU" target="_blank" rel="noopener">YouTube</a>
       </nav>
       <p class="footer__legal">© <span id="year">2026</span> Gambi · Spectacle humoristique pour enfants et adultes</p>
     </div>
@@ -226,7 +232,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="evenements.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="evenements.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
