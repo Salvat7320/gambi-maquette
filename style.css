@@ -229,6 +229,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .form__row{grid-template-columns:1fr}
   .next-pill{top:110px;font-size:.8rem}
   .hero__content .eyebrow{letter-spacing:.08em;font-size:.72rem}
+  .scroll-cue{display:none}
   .hero__actions .btn{width:100%}
   .hero__actions{width:100%;max-width:340px}
   .footer nav{flex-wrap:wrap;gap:16px}
