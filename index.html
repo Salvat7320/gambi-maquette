@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gambi — Spectacle humoristique pour enfants et adultes</title>
+  <meta name="description" content="Gambi, spectacle humoristique pour enfants et adultes, avec une partie visuelle importante et des animaux préhistoriques. Prochaines dates, avis et réservations.">
+  <meta name="theme-color" content="#07110c">
+  <meta property="og:title" content="Gambi — Spectacle humoristique">
+  <meta property="og:description" content="Une conférence sur les animaux préhistoriques… par un professeur qui finit par devenir l'un d'eux.">
+  <meta property="og:image" content="img/hero-jungle.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/gambi-avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Spicy+Rice&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-jungle.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">Maquette de démonstration — les dates de l'agenda sont fictives</div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Gambi, retour en haut">
+        <img src="img/gambi-avatar.jpg" alt="" width="34" height="34">
+        <span class="wordmark">gambi</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Menu principal">
+        <a href="#spectacle">Le spectacle</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#avis">Avis</a>
+        <a href="#inviter" class="nav__cta">Inviter Gambi</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Accueil">
+      <div class="hero__media" id="heroMedia">
+        <img src="img/hero-jungle.jpg" alt="Le professeur Gambi, surpris, accroupi dans une jungle préhistorique pendant qu'un T-Rex surgit derrière lui">
+      </div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="eyebrow reveal">Spectacle humoristique · Enfants &amp; adultes</p>
+        <h1 class="hero__title reveal"><span class="wordmark">gambi</span></h1>
+        <p class="hero__lead reveal">Spectacle humoristique pour enfants et adultes, avec une partie visuelle importante et des animaux préhistoriques.</p>
+        <div class="hero__actions reveal">
+          <a href="#agenda" class="btn btn--primary">Voir les prochaines dates</a>
+          <a href="#spectacle" class="btn btn--ghost">Découvrir l'univers</a>
+        </div>
+      </div>
+      <a href="#agenda" class="next-pill reveal" id="nextPill" hidden>
+        <span class="next-pill__dot"></span>
+        <span id="nextPillText"></span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#spectacle" class="scroll-cue" aria-label="Faire défiler"><span></span></a>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" id="spectacle">
+      <p class="statement__text reveal">
+        Le professeur Gambi donne une conférence sur les animaux préhistoriques.
+        <span class="muted">Puis il devient l'un d'eux.</span>
+      </p>
+    </section>
+
+    <!-- LE COMIQUE -->
+    <section class="story">
+      <div class="container story__grid">
+        <figure class="story__media reveal">
+          <img src="img/gambi-scene.jpg" alt="Gambi sur scène au Festival du rire" loading="lazy">
+          <figcaption>Festival du rire — La Ruche, Charleroi</figcaption>
+        </figure>
+        <div class="story__text">
+          <p class="eyebrow eyebrow--accent reveal">Le comique</p>
+          <h2 class="h2 reveal">Tout repose sur l'effet de surprise.</h2>
+          <p class="body-lg reveal">Ce qui est important dans ce spectacle, c'est l'effet de surprise. Le jeu corporel donne un côté dessin animé, cartoon, aux séquences où le professeur Gambi se transforme pour jouer les animaux dont il est question dans la conférence.</p>
+          <p class="body-lg reveal">Chaque fois que j'en ai fait des extraits sur scène, cela faisait rire le public. <strong>Et du moment que le public rit, le plaisir est partagé.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILIERS -->
+    <section class="pillars">
+      <div class="container">
+        <div class="pillars__grid">
+          <article class="pillar reveal">
+            <span class="pillar__num">01</span>
+            <h3>L'effet de surprise</h3>
+            <p>Personne ne sait quand la conférence va basculer. C'est là que la salle éclate de rire.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__num">02</span>
+            <h3>Un jeu de corps cartoon</h3>
+            <p>Le professeur se transforme sous vos yeux, comme dans un dessin animé.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__num">03</span>
+            <h3>Les animaux préhistoriques</h3>
+            <p>Une partie visuelle importante, pour les enfants comme pour les adultes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section class="agenda light" id="agenda">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--dark reveal">Agenda</p>
+          <h2 class="h2 reveal">Prochaines dates.</h2>
+          <p class="body-lg muted-dark reveal">Retrouvez Gambi près de chez vous. Les dates passées disparaissent automatiquement.</p>
+          <p class="demo-note reveal">Simulation : dates fictives pour la maquette</p>
+        </div>
+
+        <article class="feature reveal" id="feature" hidden>
+          <div class="feature__media">
+            <img src="img/hero-jungle.jpg" alt="" loading="lazy">
+          </div>
+          <div class="feature__body">
+            <p class="feature__label">Prochaine représentation</p>
+            <h3 class="feature__title" id="featureTitle"></h3>
+            <p class="feature__meta" id="featureMeta"></p>
+            <div class="countdown" id="countdown" aria-live="polite">
+              <div><strong id="cdD">0</strong><span>jours</span></div>
+              <div><strong id="cdH">0</strong><span>heures</span></div>
+              <div><strong id="cdM">0</strong><span>minutes</span></div>
+            </div>
+            <div class="feature__actions" id="featureActions"></div>
+          </div>
+        </article>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrer les dates">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Toutes</button>
+          <button class="chip" data-filter="Tout public" role="tab" aria-selected="false">Tout public</button>
+          <button class="chip" data-filter="Festival" role="tab" aria-selected="false">Festivals</button>
+          <button class="chip" data-filter="Scolaire" role="tab" aria-selected="false">Scolaire</button>
+        </div>
+
+        <ol class="events" id="events"></ol>
+        <p class="events__empty" id="eventsEmpty" hidden>Aucune date dans cette catégorie pour le moment.</p>
+      </div>
+    </section>
+
+    <!-- AVIS -->
+    <section class="reviews light" id="avis">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--dark reveal">Ils sont venus</p>
+          <h2 class="h2 reveal">Le public en parle.</h2>
+        </div>
+        <div class="reviews__grid">
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Gambi est un vrai géant ! On s'est tous mis à rire pendant 2 heures. Un moment magique pour toute la famille. »</blockquote>
+            <figcaption><span class="avatar">JL</span><span><strong>Julien L.</strong><small>15 juin 2026</small></span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Les animations sont géniales. Mon fils adore les dinosaures et les jeux. Gambi est le meilleur ! »</blockquote>
+            <figcaption><span class="avatar">SM</span><span><strong>Sophie M.</strong><small>12 juin 2026</small></span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Une ambiance incroyable. Gambi a su captiver tout le monde. On a adoré les histoires et les jeux. »</blockquote>
+            <figcaption><span class="avatar">MD</span><span><strong>Marc D.</strong><small>8 juin 2026</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVITER -->
+    <section class="invite" id="inviter">
+      <div class="container invite__grid">
+        <div class="invite__media reveal">
+          <img src="img/gambi-portrait.jpg" alt="Portrait de Gambi en t-shirt jaune" loading="lazy">
+        </div>
+        <div class="invite__form-wrap">
+          <p class="eyebrow eyebrow--accent reveal">Inviter Gambi</p>
+          <h2 class="h2 reveal">Un anniversaire, une fête, un spectacle ?</h2>
+          <p class="body-lg muted reveal">Racontez-nous votre événement. Gambi vous répond rapidement.</p>
+
+          <form class="form reveal" id="inviteForm" novalidate>
+            <div class="form__row">
+              <label class="field"><span>Prénom*</span><input name="prenom" autocomplete="given-name" required></label>
+              <label class="field"><span>Nom*</span><input name="nom" autocomplete="family-name" required></label>
+            </div>
+            <label class="field"><span>Email de l'organisateur*</span><input type="email" name="email" autocomplete="email" required></label>
+            <fieldset class="field field--choices">
+              <legend>Type d'événement*</legend>
+              <div class="choices">
+                <label><input type="radio" name="type" value="Anniversaire" required><span>Anniversaire</span></label>
+                <label><input type="radio" name="type" value="Fête d'entreprise"><span>Fête d'entreprise</span></label>
+                <label><input type="radio" name="type" value="Spectacle"><span>Spectacle</span></label>
+                <label><input type="radio" name="type" value="Autre"><span>Autre</span></label>
+              </div>
+            </fieldset>
+            <label class="field"><span>Message pour Gambi</span><textarea name="message" rows="4" placeholder="Date, lieu, nombre d'invités…"></textarea></label>
+            <button class="btn btn--primary btn--block" type="submit">Envoyer l'invitation</button>
+            <p class="form__status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="wordmark footer__brand">gambi</a>
+      <nav aria-label="Pied de page">
+        <a href="#spectacle">Le spectacle</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#avis">Avis</a>
+        <a href="#inviter">Contact</a>
+      </nav>
+      <p class="footer__legal">© <span id="year">2026</span> Gambi · Spectacle humoristique pour enfants et adultes</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="evenements.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
